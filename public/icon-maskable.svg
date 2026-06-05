@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MacroBrain">
+  <defs>
+    <linearGradient id="bgm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/>
+      <stop offset="1" stop-color="#171717"/>
+    </linearGradient>
+    <linearGradient id="ringm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="0.5" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- full-bleed background for maskable safe zone -->
+  <rect width="512" height="512" fill="url(#bgm)"/>
+  <!-- artwork kept within the inner 80% safe area -->
+  <circle cx="256" cy="256" r="104" fill="none" stroke="#27272a" stroke-width="30"/>
+  <circle cx="256" cy="256" r="104" fill="none" stroke="url(#ringm)" stroke-width="30"
+          stroke-linecap="round" stroke-dasharray="490 653" transform="rotate(-90 256 256)"/>
+  <path d="M210 304 V216 L256 270 L302 216 V304"
+        fill="none" stroke="#ffffff" stroke-width="22"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
